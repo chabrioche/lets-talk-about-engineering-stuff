@@ -1,4 +1,4 @@
-# Let's talk about engineering stuff
+# Let's talk about engineering stuff 💬
 
 Hello,
 
