@@ -2,8 +2,7 @@
 
 Hello! 👋
 
-There is no code here. This repository hosts [discussions](https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions) about engineering: questions that I ask myself, ideas
-to challenge, and what we learn on the way.
+There is no code here. This repository hosts [discussions](https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions) about engineering: questions that I ask myself, ideas to challenge, and what we learn on the way.
 
 If a topic interests you, please feel free to answer. If you would like to talk about something else, start your own.
 
@@ -29,13 +28,6 @@ If a topic interests you, please feel free to answer. If you would like to talk 
 </table>
 
 [See all the discussions](https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions)
-
-## How to take part
-
-- **Answer a topic**: open it and write a comment. An experience, a link or a doubt is welcome.
-- **Start a topic**: [open a new discussion](https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions/new/choose) and ask your question.
-
-You only need a GitHub account.
 
 Thanks!
 
