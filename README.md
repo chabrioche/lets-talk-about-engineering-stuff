@@ -31,4 +31,4 @@ If a topic interests you, please feel free to answer. If you would like to talk 
 
 Thanks!
 
-<p><a href="https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions/new/choose"><img alt="Your turn: start a discussion" src="docs/images/your-turn.svg" width="100%"></a></p>
+<p><a href="https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions/new/choose"><img alt="Start a discussion" src="docs/images/coffee.svg" width="100%"></a></p>
