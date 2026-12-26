@@ -6,27 +6,6 @@ There is no code here. This repository hosts [discussions](https://github.com/ch
 
 If a topic interests you, please feel free to answer. If you would like to talk about something else, start your own.
 
-## Topics to start with
-
-<table>
-  <tr>
-    <th width="80">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-    <th align="left" width="1000">Question</th>
-  </tr>
-  <tr>
-    <td width="80"><img alt="" src="docs/images/brain.svg" width="80"></td>
-    <td><b><a href="https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions/2">Are LLMs ruining my brain? Or, on the contrary, are they training it?</a></b></td>
-  </tr>
-  <tr>
-    <td width="80"><img alt="" src="docs/images/memory.svg" width="80"></td>
-    <td><b><a href="https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions/3">How can an LLM be provided with mid- and long-term context capabilities?</a></b></td>
-  </tr>
-  <tr>
-    <td width="80"><img alt="" src="docs/images/evaluate.svg" width="80"></td>
-    <td><b><a href="https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions/5">How do you evaluate an agentic chain?</a></b></td>
-  </tr>
-</table>
-
 [See all the discussions](https://github.com/chabrioche/lets-talk-about-engineering-stuff/discussions)
 
 Thanks!
